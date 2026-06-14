@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+out/
+target/
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.DS_Store
+*.log
+
+!gradle/wrapper/gradle-wrapper.jar
